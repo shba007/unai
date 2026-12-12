@@ -338,7 +338,7 @@ services:
     command: torchserve --model-store /home/model-server/model-store --models my_model=TranslationClassifier.mar
 
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine@sha256:5ff02674c0b20dbb699e58729e56619dec69c9f3f691f303b629c0326f552c89
     command: "-d 1"
     volumes:
       - db-data:/var/lib/postgresql/data
