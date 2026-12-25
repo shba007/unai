@@ -28,7 +28,7 @@ services:
       - 2310:4200
 
   prefect-server:
-    image: prefecthq/prefect:3.2-python3.12
+    image: prefecthq/prefect:3.9-python3.12@sha256:cb6874b745d3c61b0bcfd6a1d65c6bf7bd1427aaceea203625ce5923ce8a61f8
     restart: on-failure:3
     ports:
       - "1410:4200"
@@ -50,7 +50,7 @@ services:
       - open-webui:/app/backend/data
 
   ollama:
-    image: ollama/ollama:0.13.3-rocm
+    image: ollama/ollama:0.40.25-rocm@sha256:8fe02f1eac700d5149e154bb9ac9297ef192abaff0e0756a39912c8961d13e07
     restart: on-failure:3
     ports:
       - 1100:11434
@@ -311,7 +311,7 @@ services:
     #                       - gpu
 
   tf-serve:
-    image: "tensorflow/serving:2.19.0"
+    image: "tensorflow/serving:2.22.0@sha256:3fc9bdecbe12962b176aa37668a9c74cacb38321f57c1c08285e89189d4a610c"
     restart: on-failure:3
     ports:
       - 1310:8500
